@@ -1,36 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <meta
+        name="description"
+        content="Timsi Thukral — BCA student and web developer building thoughtful web applications."
+    >
+
     <title>Timsi Thukral | Web Developer</title>
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@500;600;700&display=swap"
-        rel="stylesheet">
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
 
-    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- ================= NAVBAR ================= -->
+    <div class="page-decoration decoration-one"></div>
+    <div class="page-decoration decoration-two"></div>
 
+    <!-- NAVBAR -->
     <header class="navbar">
 
-        <div class="logo">
-            Timsi<span>.</span>
-        </div>
+        <a href="#home" class="logo" aria-label="Timsi home">
+            <span class="logo-mark">T</span>
+            <span>timsi.</span>
+        </a>
+
+        <button
+            class="menu-btn"
+            id="menuBtn"
+            aria-label="Open navigation"
+            aria-expanded="false"
+        >
+            <span></span>
+            <span></span>
+        </button>
 
         <nav class="nav-links">
-            <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
@@ -38,513 +53,801 @@
             <a href="#contact">Contact</a>
         </nav>
 
-        <button
-            class="menu-btn"
-            id="menuBtn"
-            aria-expanded="false"
-            aria-label="Open navigation menu">
-            ☰
-        </button>
-
     </header>
 
 
-    <!-- ================= HERO ================= -->
+    <main>
 
-    <section class="hero" id="home">
+        <!-- ================= HERO ================= -->
 
-        <div class="hero-content">
+        <section class="hero section" id="home">
 
-            <p class="eyebrow">
-                HELLO, I'M
-            </p>
+            <div class="hero-content">
 
-            <h1>
-                Timsi<br>
-                <em>Thukral.</em>
-            </h1>
-
-            <h2>
-                BCA Student | Aspiring Web Developer
-            </h2>
-
-            <p class="hero-text">
-                I build clean, responsive and user-focused websites
-                while growing my skills in modern web development.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#projects" class="btn primary-btn">
-                    View My Work
-                </a>
-
-                <a href="#contact" class="btn secondary-btn">
-                    Let's Connect
-                </a>
-
-            </div>
-
-        </div>
-
-
-        <!-- Decorative Illustration -->
-
-        <div class="hero-visual">
-
-            <div class="blob"></div>
-
-            <div class="floating-card card-one">
-                HTML
-            </div>
-
-            <div class="floating-card card-two">
-                CSS
-            </div>
-
-            <div class="floating-card card-three">
-                JavaScript
-            </div>
-
-            <div class="floating-card card-four">
-                Git & GitHub
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= ABOUT ================= -->
-
-    <section class="section about-section" id="about">
-
-        <div class="section-heading">
-
-            <p class="eyebrow">
-                01 — ABOUT ME
-            </p>
-
-            <h2>
-                A student who loves<br>
-                <em>learning & building.</em>
-            </h2>
-
-        </div>
-
-
-        <div class="about-content">
-
-            <div class="about-text">
-
-                <p>
-                    I'm Timsi, a BCA student with a growing interest in
-                    web development and software engineering.
-                </p>
-
-                <p>
-                    I enjoy turning ideas into clean, responsive and
-                    functional web experiences using HTML, CSS and
-                    JavaScript.
-                </p>
-
-                <p>
-                    I'm currently strengthening my frontend foundation
-                    and exploring modern technologies such as React.js,
-                    while also learning backend development with Node.js.
-                </p>
-
-                <p>
-                    Alongside web development, I have a foundation in
-                    SQL, Python and data analytics, which helps me
-                    approach problems with both creativity and logic.
-                </p>
-
-                <p>
-                    My goal is to gain real-world experience through
-                    internships, practical projects and opportunities
-                    where I can keep learning and building.
-                </p>
-
-            </div>
-
-
-            <div class="about-card">
-
-                <div class="stat">
-                    <strong>2028</strong>
-                    <span>Expected Graduation</span>
+                <div class="eyebrow">
+                    <span class="status-dot"></span>
+                    Open to learning & building
                 </div>
 
-                <div class="stat">
-                    <strong>BCA</strong>
-                    <span>3rd Semester</span>
-                </div>
-
-                <div class="stat">
-                    <strong>8.88</strong>
-                    <span>Latest Semester CGPA</span>
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= SKILLS ================= -->
-
-    <section class="section skills-section" id="skills">
-
-        <div class="section-heading">
-
-            <p class="eyebrow">
-                02 — SKILLS
-            </p>
-
-            <h2>
-                Technologies I'm<br>
-                <em>working with.</em>
-            </h2>
-
-        </div>
-
-
-        <div class="skills-grid">
-
-            <!-- Frontend -->
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    &lt;/&gt;
-                </div>
-
-                <h3>
-                    Frontend Development
-                </h3>
-
-                <p>
-                    HTML · CSS · JavaScript
+                <p class="hero-kicker">
+                    Hi, I'm Timsi ✦
                 </p>
 
-            </div>
+                <h1>
+                    I build things
+                    <span>for the web.</span>
+                </h1>
 
-
-            <!-- Programming -->
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    ⌘
-                </div>
-
-                <h3>
-                    Programming
-                </h3>
-
-                <p>
-                    Java · Python · C
+                <p class="hero-text">
+                    I'm a BCA student and web developer who enjoys turning ideas
+                    into clean, useful and responsive web experiences.
                 </p>
 
-            </div>
+                <div class="hero-actions">
 
-
-            <!-- Database -->
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    ◈
-                </div>
-
-                <h3>
-                    Database & Data
-                </h3>
-
-                <p>
-                    SQL · Excel · Power BI
-                </p>
-
-            </div>
-
-
-            <!-- Tools -->
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    ✦
-                </div>
-
-                <h3>
-                    Tools & Platforms
-                </h3>
-
-                <p>
-                    Git · GitHub
-                </p>
-
-            </div>
-
-        </div>
-
-
-        <!-- Currently Learning -->
-
-        <div class="learning-section">
-
-            <p class="eyebrow">
-                CURRENTLY LEARNING
-            </p>
-
-            <div class="learning-tags">
-                <span>React.js</span>
-                <span>Node.js</span>
-                <span>Express.js</span>
-                <span>REST APIs</span>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= PROJECTS ================= -->
-
-    <section class="section projects-section" id="projects">
-
-        <div class="section-heading">
-
-            <p class="eyebrow">
-                03 — PROJECTS
-            </p>
-
-            <h2>
-                Things I'm<br>
-                <em>building.</em>
-            </h2>
-
-            <p class="muted">
-                I believe the best way to learn development is by
-                building real projects. Here are some of the projects
-                I'm building while growing as a web developer.
-            </p>
-
-        </div>
-
-
-        <!-- SITARA PROJECT -->
-
-        <div class="project-card">
-
-            <div class="project-card-content">
-
-                <p class="project-number">
-                    01 — E-COMMERCE
-                </p>
-
-                <h3>
-                    SITARA — Jewellery<br>
-                    E-Commerce Website
-                </h3>
-
-                <p class="project-description">
-                    A responsive jewellery e-commerce website built from
-                    scratch using HTML, CSS and JavaScript. It features
-                    dynamic products, search, filtering, sorting,
-                    individual product pages, quantity controls and a
-                    LocalStorage-based shopping cart.
-                </p>
-
-
-                <div class="project-tech">
-
-                    <span>HTML5</span>
-                    <span>CSS3</span>
-                    <span>JavaScript</span>
-                    <span>LocalStorage</span>
-                    <span>Git</span>
-                    <span>GitHub Pages</span>
-
-                </div>
-
-
-                <div class="project-links">
-
-                    <a
-                        href="https://codebytimsi.github.io/sitara-jewellery-store/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="btn primary-btn">
-                        Live Demo ↗
+                    <a href="#projects" class="btn btn-primary">
+                        See my work
+                        <span>↗</span>
                     </a>
 
-                    <a
-                        href="https://github.com/codebytimsi/sitara-jewellery-store"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="btn secondary-btn">
-                        GitHub ↗
+                    <a href="#contact" class="btn btn-secondary">
+                        Let's connect
                     </a>
 
                 </div>
 
-            </div>
-
-
-            <div class="project-card-side">
-
-                <div class="project-icon">
-                    ✦
+                <div class="hero-meta">
+                    <span>HTML · CSS · JavaScript</span>
+                    <span class="meta-divider">✦</span>
+                    <span>Node · Express · APIs</span>
                 </div>
 
-                <p>
-                    Responsive<br>
-                    E-Commerce<br>
-                    Experience
+            </div>
+
+
+            <!-- HERO VISUAL -->
+
+            <div class="hero-visual">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="code-card">
+
+                    <div class="window-bar">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <small>timsi.js</small>
+                    </div>
+
+                    <div class="code-body">
+
+                        <div class="code-line">
+                            <span class="line-number">01</span>
+                            <span>
+                                <i class="purple">const</i>
+                                <b>developer</b> = {
+                            </span>
+                        </div>
+
+                        <div class="code-line indent">
+                            <span class="line-number">02</span>
+                            <span>
+                                name: <em>"Timsi"</em>,
+                            </span>
+                        </div>
+
+                        <div class="code-line indent">
+                            <span class="line-number">03</span>
+                            <span>
+                                focus: <em>"web development"</em>,
+                            </span>
+                        </div>
+
+                        <div class="code-line indent">
+                            <span class="line-number">04</span>
+                            <span>
+                                learning: <em>"React.js"</em>,
+                            </span>
+                        </div>
+
+                        <div class="code-line indent">
+                            <span class="line-number">05</span>
+                            <span>
+                                coffee: <em>true</em>
+                            </span>
+                        </div>
+
+                        <div class="code-line">
+                            <span class="line-number">06</span>
+                            <span>};</span>
+                        </div>
+
+                        <div class="code-line output">
+                            <span class="line-number">07</span>
+                            <span>
+                                developer.<b>build</b>();
+                                <i>✦</i>
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="floating-note note-one">
+                    <span>✦</span>
+                    clean UI
+                </div>
+
+                <div class="floating-note note-two">
+                    <span>⌁</span>
+                    always learning
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section class="section about-section" id="about">
+
+            <div class="section-heading">
+
+                <p class="section-label">
+                    01 / about
+                </p>
+
+                <h2>
+                    A little bit<br>
+                    <span>about me.</span>
+                </h2>
+
+            </div>
+
+
+            <div class="about-grid">
+
+                <div class="about-intro">
+
+                    <p class="large-copy">
+                        I'm currently pursuing my
+                        <strong>BCA</strong>
+                        and building my foundation as a web developer.
+                    </p>
+
+                    <p>
+                        I like working on projects where I can understand how
+                        the pieces connect — from a responsive interface in the
+                        browser to backend routes and APIs.
+                    </p>
+
+                </div>
+
+
+                <div class="about-card">
+
+                    <div class="card-star">
+                        ✦
+                    </div>
+
+                    <h3>
+                        What I'm working toward
+                    </h3>
+
+                    <p>
+                        Growing from frontend development into full-stack web
+                        development, one real project at a time.
+                    </p>
+
+
+                    <div class="mini-facts">
+
+                        <div>
+                            <strong>2028</strong>
+                            <span>Graduation</span>
+                        </div>
+
+                        <div>
+                            <strong>BCA</strong>
+                            <span>3rd semester</span>
+                        </div>
+
+                        <div>
+                            <strong>Web</strong>
+                            <span>Current focus</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SKILLS ================= -->
+
+        <section class="section skills-section" id="skills">
+
+            <div class="section-heading centered">
+
+                <p class="section-label">
+                    02 / skills
+                </p>
+
+                <h2>
+                    Tools I use to<br>
+                    <span>make things work.</span>
+                </h2>
+
+            </div>
+
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+
+                    <div class="skill-icon">
+                        01
+                    </div>
+
+                    <h3>
+                        Frontend
+                    </h3>
+
+                    <p>
+                        Building responsive interfaces with clean structure
+                        and thoughtful styling.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                </article>
+
+
+                <article class="skill-card featured-skill">
+
+                    <div class="skill-icon">
+                        02
+                    </div>
+
+                    <h3>
+                        Backend
+                    </h3>
+
+                    <p>
+                        Creating server-side applications, routes and
+                        API-driven experiences.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>Node.js</span>
+                        <span>Express.js</span>
+                        <span>REST APIs</span>
+                    </div>
+
+                </article>
+
+
+                <article class="skill-card">
+
+                    <div class="skill-icon">
+                        03
+                    </div>
+
+                    <h3>
+                        Programming
+                    </h3>
+
+                    <p>
+                        Using programming fundamentals to solve problems
+                        and build applications.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>Java</span>
+                        <span>Python</span>
+                        <span>C</span>
+                    </div>
+
+                </article>
+
+
+                <article class="skill-card learning-card">
+
+                    <div class="skill-icon">
+                        04
+                    </div>
+
+                    <h3>
+                        Currently learning
+                    </h3>
+
+                    <p>
+                        Expanding my frontend toolkit and moving toward
+                        modern full-stack development.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>React.js</span>
+                        <span>Git</span>
+                        <span>GitHub</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROJECTS ================= -->
+
+        <section class="section projects-section" id="projects">
+
+            <div class="section-heading projects-heading">
+
+                <div>
+
+                    <p class="section-label">
+                        03 / selected work
+                    </p>
+
+                    <h2>
+                        Things I've<br>
+                        <span>built so far.</span>
+                    </h2>
+
+                </div>
+
+                <p class="heading-note">
+                    A few projects that show how I learn by building.
                 </p>
 
             </div>
 
-        </div>
 
-    </section>
-
-
-    <!-- ================= EDUCATION ================= -->
-
-    <section class="section education-section" id="education">
-
-        <div class="section-heading">
-
-            <p class="eyebrow">
-                04 — EDUCATION
-            </p>
-
-            <h2>
-                My academic<br>
-                <em>journey.</em>
-            </h2>
-
-        </div>
+            <div class="projects-grid">
 
 
-        <div class="education-card">
+                <!-- PROJECT 1 -->
 
-            <div class="education-year">
-                2025 — 2028
+                <article class="project-card project-large">
+
+                    <div class="project-preview intern-preview">
+
+                        <div class="preview-browser">
+
+                            <div class="preview-top">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+
+                                <small>
+                                    intern finder
+                                </small>
+                            </div>
+
+                            <div class="preview-content">
+
+                                <div class="preview-search"></div>
+
+                                <div class="preview-layout">
+
+                                    <div class="preview-filter"></div>
+
+                                    <div class="preview-results">
+                                        <div></div>
+                                        <div></div>
+                                        <div></div>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="project-info">
+
+                        <div class="project-topline">
+
+                            <span>01</span>
+
+                            <div class="project-links">
+
+                                <a
+                                    href="https://intern-finder-0hyb.onrender.com/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="Open Intern Finder"
+                                >
+                                    ↗
+                                </a>
+
+                                <a
+                                    href="https://github.com/codebytimsi/intern-finder"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="Open Intern Finder GitHub"
+                                >
+                                    GH
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <h3>
+                            Intern Finder
+                        </h3>
+
+                        <p>
+                            A web application for finding internships based on
+                            skills, interests, location and preferred work mode.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Web App</span>
+                            <span>API</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 2 -->
+
+                <article class="project-card">
+
+                    <div class="project-preview jewellery-preview">
+
+                        <div class="jewellery-window">
+
+                            <div class="jewellery-nav">
+
+                                <b>
+                                    sitara
+                                </b>
+
+                                <span>
+                                    Jewellery · New arrivals · Cart
+                                </span>
+
+                            </div>
+
+
+                            <div class="jewellery-hero">
+
+                                <span>
+                                    JEWELLERY<br>
+                                    <b>
+                                        THAT FEELS<br>
+                                        LIKE YOU.
+                                    </b>
+                                </span>
+
+                                <div class="jewel-orb">
+                                    ✦
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="project-info">
+
+                        <div class="project-topline">
+
+                            <span>02</span>
+
+                            <div class="project-links">
+
+                                <a
+                                    href="https://codebytimsi.github.io/sitara-jewellery-store/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="Open Sitara live site"
+                                >
+                                    ↗
+                                </a>
+
+                                <a
+                                    href="https://github.com/codebytimsi/sitara-jewellery-store"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="Open Sitara GitHub"
+                                >
+                                    GH
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <h3>
+                            Sitara Jewellery Store
+                        </h3>
+
+                        <p>
+                            My first frontend project with product browsing,
+                            filtering, search, quantity controls and a
+                            LocalStorage cart.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Frontend</span>
+                            <span>Responsive</span>
+                            <span>LocalStorage</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 3 -->
+
+                <article class="project-card">
+
+                    <div class="project-preview student-preview">
+
+                        <div class="student-window">
+
+                            <div class="student-title">
+                                <span>
+                                    Student Management System
+                                </span>
+
+                                <b>+</b>
+                            </div>
+
+
+                            <div class="student-row header">
+                                <span>Student</span>
+                                <span>Course</span>
+                                <span>Status</span>
+                            </div>
+
+                            <div class="student-row">
+                                <span>Student 01</span>
+                                <span>BCA</span>
+                                <i>Active</i>
+                            </div>
+
+                            <div class="student-row">
+                                <span>Student 02</span>
+                                <span>BCA</span>
+                                <i>Active</i>
+                            </div>
+
+                            <div class="student-row">
+                                <span>Student 03</span>
+                                <span>BCA</span>
+                                <i>Active</i>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="project-info">
+
+                        <div class="project-topline">
+
+                            <span>03</span>
+
+                            <div class="project-links">
+
+                                <a
+                                    href="https://github.com/codebytimsi/StudentManagementSystem"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="Open Student Management System GitHub"
+                                >
+                                    GH
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <h3>
+                            Student Management System
+                        </h3>
+
+                        <p>
+                            A Java project focused on application logic and
+                            managing student-related data.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Java</span>
+                            <span>OOP</span>
+                            <span>Application</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
             </div>
 
-            <div class="education-info">
+        </section>
 
-                <h3>
-                    Bachelor of Computer Applications
-                </h3>
 
-                <p>
-                    Dyal Singh College, Karnal
+        <!-- ================= EDUCATION ================= -->
+
+        <section class="section education-section" id="education">
+
+            <div class="section-heading">
+
+                <p class="section-label">
+                    04 / education
                 </p>
 
-                <p class="education-detail">
-                    Currently pursuing BCA · 3rd Semester
-                </p>
+                <h2>
+                    Where I'm<br>
+                    <span>learning.</span>
+                </h2>
 
             </div>
 
-        </div>
+
+            <div class="education-card">
+
+                <div class="education-year">
+                    2025 — 2028
+                </div>
 
 
-        <div class="education-card">
+                <div class="education-main">
 
-            <div class="education-year">
-                Class XII
-            </div>
+                    <p class="education-label">
+                        Bachelor of Computer Applications
+                    </p>
 
-            <div class="education-info">
+                    <h3>
+                        Dyal Singh College, Karnal
+                    </h3>
 
-                <h3>
-                    Senior Secondary Education
-                </h3>
+                    <p>
+                        Currently pursuing BCA and strengthening my foundations
+                        in programming, web development and software development.
+                    </p>
 
-                <p>
-                    85%
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
+                </div>
 
 
-    <!-- ================= CONTACT ================= -->
+                <div class="education-status">
 
-    <section class="section contact-section" id="contact">
+                    <span class="status-dot"></span>
 
-        <div class="contact-box">
+                    3rd semester
 
-            <p class="eyebrow">
-                05 — CONTACT
-            </p>
-
-            <h2>
-                Let's build something<br>
-                <em>together.</em>
-            </h2>
-
-            <p>
-                I'm currently open to internship opportunities,
-                learning experiences and meaningful collaborations.
-            </p>
-
-
-            <div class="contact-buttons">
-
-                <a
-                    href="mailto:thukraltimsi@gmail.com"
-                    class="btn primary-btn">
-                    Email Me
-                </a>
-
-                <a
-                    href="https://www.linkedin.com/in/timsi-thukral-325b06448"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn secondary-btn">
-                    LinkedIn
-                </a>
-
-                <a
-                    href="https://github.com/codebytimsi"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn secondary-btn">
-                    GitHub
-                </a>
+                </div>
 
             </div>
 
-        </div>
-
-    </section>
+        </section>
 
 
-    <!-- ================= FOOTER ================= -->
+        <!-- ================= CONTACT ================= -->
+
+        <section class="section contact-section" id="contact">
+
+            <div class="contact-card">
+
+                <div class="contact-copy">
+
+                    <p class="section-label">
+                        05 / contact
+                    </p>
+
+                    <h2>
+                        Let's build something<br>
+                        <span>worth opening.</span>
+                    </h2>
+
+                    <p>
+                        Whether it's a project, collaboration or just a good
+                        conversation about web development — my inbox is open.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-actions">
+
+                    <!-- Replace this email with your real email -->
+                    <a
+                        class="contact-email"
+                        href="mailto:thukraltimsi@g"
+                    >
+                        <span>
+                            Say hello
+                        </span>
+
+                        <strong>
+                            ✦
+                        </strong>
+                    </a>
+
+
+                    <div class="social-links">
+
+                        <a
+                            href="https://github.com/codebytimsi"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            GitHub ↗
+                        </a>
+
+                        <a
+                            href="https://www.linkedin.com/in/timsi-thukral-325b06448/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            LinkedIn ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
 
     <footer>
 
-        <p>
-            © 2026 Timsi Thukral. Built with curiosity & code. ✦
-        </p>
+        <div class="footer-line"></div>
+
+        <div class="footer-content">
+
+            <span>
+                © <span id="year"></span> Timsi Thukral
+            </span>
+
+            <span>
+                Built with curiosity & code
+                <b>✦</b>
+            </span>
+
+        </div>
 
     </footer>
 
 
-    <!-- JavaScript -->
     <script src="script.js"></script>
 
 </body>
-
 </html>
